@@ -1,0 +1,2 @@
+(10,5,2,1) |S|=9806 c2-Bahnen 50: KEINE, 213632 Knoten, 66.4 s
+m=18 R=5 K=5: 1 Typen; KEINE (vollstaendig) 1, GEFUNDEN 0, ZEIT 0; 66 s
