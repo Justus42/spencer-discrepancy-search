@@ -1,0 +1,6 @@
+Typen in a4_typen_alle: 43 verschieden: 43 | gate-Eintraege 43 dfs-Eintraege 43
+gefunden irgendwo: []
+zwei Programme 6 [(11, 3, 2, 2), (10, 5, 3, 0), (9, 6, 3, 0), (9, 5, 4, 0), (8, 6, 4, 0), (6, 6, 6, 0)]
+nur kern3_gate 30
+nur dfs 0 []
+offen 7 [(7, 5, 3, 3), (7, 4, 4, 3), (6, 6, 4, 2), (6, 5, 4, 3), (6, 4, 4, 4), (5, 5, 5, 3), (5, 5, 4, 4)]

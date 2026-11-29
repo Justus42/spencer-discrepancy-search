@@ -1,0 +1,2 @@
+(7,7,4,0) |S|=9885 c2-Bahnen 47: KEINE, 299488 Knoten, 92.2 s
+m=18 R=5 K=5: 1 Typen; KEINE (vollstaendig) 1, GEFUNDEN 0, ZEIT 0; 92 s

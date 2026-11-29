@@ -1,0 +1,15 @@
+s0c_K8lsw_5-5-4-4.matrix.txt: 64 Woerter, Kern 8 Elemente, 8 Klassen
+Typ (5,5,4,4) m=18 R=5: |S|=11558; vorgegebene 8 Klassen: offen 0; ohne die letzten 3: offen 1773; Suche nach 3 neuen: GEFUNDEN, 972351 Knoten, 44.5 s
+  gefundene Ergaenzung deckt: offen 0
+s0c_K8lsw_6-5-4-3.matrix.txt: 64 Woerter, Kern 8 Elemente, 8 Klassen
+Typ (6,5,4,3) m=18 R=5: |S|=11388; vorgegebene 8 Klassen: offen 0; ohne die letzten 3: offen 1907; Suche nach 3 neuen: GEFUNDEN, 425597 Knoten, 21.9 s
+  gefundene Ergaenzung deckt: offen 0
+s0c_K8lsw_6-6-3-3.matrix.txt: 64 Woerter, Kern 8 Elemente, 8 Klassen
+Typ (6,6,3,3) m=18 R=5: |S|=11163; vorgegebene 8 Klassen: offen 0; ohne die letzten 3: offen 2626; Suche nach 3 neuen: GEFUNDEN, 3 Knoten, 0.0 s
+  gefundene Ergaenzung deckt: offen 0
+s0c_K8lsw_7-4-4-3.matrix.txt: 64 Woerter, Kern 8 Elemente, 8 Klassen
+Typ (7,4,4,3) m=18 R=5: |S|=11250; vorgegebene 8 Klassen: offen 0; ohne die letzten 3: offen 2143; Suche nach 3 neuen: GEFUNDEN, 318828 Knoten, 12.5 s
+  gefundene Ergaenzung deckt: offen 0
+s0c_K8lsw_7-4-4-3.matrix.txt: 64 Woerter, Kern 8 Elemente, 8 Klassen
+Typ (7,4,4,3) m=18 R=5: |S|=11250; vorgegebene 8 Klassen: offen 0; ohne die letzten 4: offen 4368; Suche nach 4 neuen: GEFUNDEN, 253361 Knoten, 10.0 s
+  gefundene Ergaenzung deckt: offen 0
