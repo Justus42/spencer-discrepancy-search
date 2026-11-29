@@ -2,7 +2,7 @@
 
 Orchestrator-Gate. Sitzungsbranch `ccr-05f5d1c6-2a6jyz` (Commit `369b71a`, enthält `main` = `9703f34`; `main` seitdem unverändert).
 Auftrag `notes/kern3_folge_2026-11-26_auftrag.md`, Protokoll `notes/laeufe/2026-11-26_kern3_folge.md`.
-Beginn 06:46 UTC, Ende 06:59 UTC (Containeruhr, `date`; 07:46 bis 08:59 Uhr MEZ). Eigene Skripte und Logs: `notes/orchestrator/2026-11-29_gate_kern3_folge/`
+Beginn 06:46 UTC, Ende 06:59 UTC (Containeruhr, `date`; 07:46 bis 07:59 Uhr MEZ). Eigene Skripte und Logs: `notes/orchestrator/2026-11-29_gate_kern3_folge/`
 (nur `zaehle_a4.py` ist neu; sonst `kern3_gate.c` und `pflanz.py` aus dem Gate zu Auftrag K). Eigene Rechenzeit etwa 11 Minuten auf 2 Kernen.
 
 ## Urteil: bestanden
