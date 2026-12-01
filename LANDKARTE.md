@@ -117,6 +117,10 @@ Eigene Tabelle, weil N = 11, 13 in den Tabellen oben fehlen. Protokoll `notes/la
 | Zirkulant mit Nulldiagonale n = 11, 14, 17 (alle Klassen) | 11/14/17 | Maximum 4, 5, 6 | 1,206 / 1,336 / 1,455 | e |
 | selbstkomplementäre Codes (13,3), Tabu-Leiter (n = 14 mit einer Null je Zeile ist äquivalent, P1) | 21 | kleinste erreichte Wortzahl **42** (21 x 13, disc 7, 3 Prüfprogramme); 40 nicht erreicht | 1,528 | e (42) / (1,565) s (40) |
 
+## Zwei Halbzeilen bei n = 11
+
+Zwei Zeilen mit je vier Hälften und sieben Einsen sowie neun Zeilen mit je einer Null und zehn Einsen, überall mit frei wählbaren Vorzeichen: Diskrepanz höchstens 5. Alle 287 Fälle bei Ziel 6 sind durch Ganzzahlzertifikate ausgeschlossen. [Lauf und Prüfung](notes/laeufe/2026-12-01_halbzeilen11.md).
+
 ## Nötige Dichte, Schranke für reelle Matrizen
 
 Für reelle n x n-Matrizen in [-1,1] (auch mit Nullen aufgefüllte) mit disc > 5√(n/8) müssen 2n Kappen den Würfel {±1}^n überdecken; jede Kappe hat
