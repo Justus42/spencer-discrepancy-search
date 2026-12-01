@@ -121,6 +121,8 @@ Eigene Tabelle, weil N = 11, 13 in den Tabellen oben fehlen. Protokoll `notes/la
 
 Zwei Zeilen mit je vier Hälften und sieben Einsen sowie neun Zeilen mit je einer Null und zehn Einsen, überall mit frei wählbaren Vorzeichen: Diskrepanz höchstens 5. Alle 287 Fälle bei Ziel 6 sind durch Ganzzahlzertifikate ausgeschlossen. [Lauf und Prüfung](notes/laeufe/2026-12-01_halbzeilen11.md).
 
+Auch drei Halbzeilen plus acht Träger-10-Zeilen und drei Profile mit Träger 8 oder 6 haben Diskrepanz höchstens 5. [Profile und Fourier-Prüfung](notes/laeufe/2026-12-01_halbzeilen11_fourier.md).
+
 ## Nötige Dichte, Schranke für reelle Matrizen
 
 Für reelle n x n-Matrizen in [-1,1] (auch mit Nullen aufgefüllte) mit disc > 5√(n/8) müssen 2n Kappen den Würfel {±1}^n überdecken; jede Kappe hat
